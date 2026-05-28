@@ -40,7 +40,7 @@ export default function Home() {
 
       <div style={{marginTop: '60px'}}>
         <a
-          href='https://wa.me/27700000000'
+          href='https://wa.me/27729074920'
           style={{
             background: 'white',
             color: 'black',
